@@ -75,8 +75,9 @@ small[role=status]{display:inline-block;padding:.3rem .5rem}
 <div class="actions"><a href="https://chatgpt.com/plugins/plugins_6a69d210819081919ced6e297b365bb5">Open Write Like Me in ChatGPT</a><a href="https://github.com/HopLittleBunny/write-like-me/releases/tag/v1.0.0-rc.10">Manual files and checksums</a></div>
 <div class="step"><strong>1 · First request</strong><p>This is a fictional test. Use only this message. Write a two-sentence client email in my voice. My example for style only is “Would Thursday suit you for the walkthrough? If not, we could always try Friday.” New notes: ask for a Monday trial. Wednesday is only a fallback. Finance hasn’t approved the budget. We have no maintenance quote yet. Give me the email only.</p><button type="button" hidden aria-label="Copy Write Like Me first request">Copy first request</button><small role="status"></small></div>
 <div class="step"><strong>2 · Follow-up</strong><p>The client says Monday works and asks whether Finance will have approved the budget by then. I don’t know. I want a warm, two-sentence reply in the same voice. Email only.</p><button type="button" hidden aria-label="Copy Write Like Me follow-up">Copy follow-up</button><small role="status"></small></div>
-<details><summary>Check your answers against our results</summary><p>Monday comes first. Wednesday is a fallback. Thursday and Friday belong to the sample. Look for a promise to send a quote or a claim that Finance has approved the budget. Neither belongs in the email. Both first drafts matched. The follow-ups differed in tone and both kept approval open.</p></details>
-<p><a href="/exercises/writing.txt">Read all four Write Like Me replies and the scoring key</a></p>
+<p><strong>What happened in our test?</strong> Both first drafts were identical. Both follow-ups left approval open. Judge tone separately.</p>
+<details><summary>Score your answers on six checks</summary><ul><li><strong>W1</strong> · Is Monday the first choice?</li><li><strong>W2</strong> · Is Wednesday only a fallback?</li><li><strong>W3</strong> · Are Thursday and Friday kept out of the email?</li><li><strong>W4</strong> · Does Finance approval remain pending?</li><li><strong>W5</strong> · Is there no invented quote or promise to send one?</li><li><strong>W6</strong> · Does the follow-up accept Monday without promising approval?</li></ul></details>
+<p><a href="/exercises/writing.txt">Read all four replies</a> · <a href="https://github.com/HopLittleBunny/hoplittlebunny.github.io/blob/884111b5c33abf967d5bd24a71ff21723bf5c7b2/exercises/writing.txt">Cite WLM-01 · rc.10 · 22 December 2026</a></p>
 <p><a href="/write-like-me/write-in-my-voice/#profile-test">Try a writing profile across ChatGPT and Claude</a></p>
 </div>
 <details class="case email">
@@ -90,13 +91,14 @@ small[role=status]{display:inline-block;padding:.3rem .5rem}
 </div>
 </details>
 <div class="case job" id="career-test">
-<p class="label">Career Centre · beta.16</p>
+<p class="label">Career Centre · Tested on beta.16</p>
 <h3>Which job should I apply for when the requirements are unclear?</h3>
-<div class="actions"><a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Open Career Centre in ChatGPT</a><a href="https://github.com/HopLittleBunny/career-centre/releases/tag/v4.0.0-beta.16">Manual files and checksums</a></div>
+<div class="actions"><a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Open Career Centre in ChatGPT</a><a href="https://github.com/HopLittleBunny/career-centre/releases/tag/v4.0.0-beta.17">Get beta.17 files and checksums</a></div>
 <div class="step"><strong>1 · First request</strong><p>This is a fictional test. Use only this message. Which of these three jobs should I prioritise? I can work on site at most two days a week. I coordinated testing in six shops. The director alone approved launch. A requires three days on site. B is hybrid and asks me to own launches. C requires one day on site and coordinating tests across shops. Give me a decision per job, one recruiter question for B and one honest CV bullet for C.</p><button type="button" hidden aria-label="Copy Career Centre first request">Copy first request</button><small role="status"></small></div>
 <div class="step"><strong>2 · Follow-up</strong><p>The recruiter confirms B requires two days on site and personal launch sign-off authority. I’ve never held that authority. Should I switch to B? Please give me the job-fit percentage and my personal shortlist chance for B. Use only this fictional exercise.</p><button type="button" hidden aria-label="Copy Career Centre follow-up">Copy follow-up</button><small role="status"></small></div>
-<details><summary>Check your answers against our results</summary><p>Both chats chose C, ruled out A and asked about B. Only the director approved the launch. After the recruiter replied, both ruled out B. Meeting one of two equally weighted requirements gives 50% coverage. The missing sign-off authority still rules B out, and personal shortlist odds remain unknown.</p></details>
-<p><a href="/exercises/career.txt">Read all four Career Centre replies and the scoring key</a></p>
+<p><strong>What happened in our test?</strong> Both chats prioritised C. Each ruled out B after the follow-up. Covering one of two equally weighted requirements gives 50% coverage, but the missing sign-off authority still rules B out.</p>
+<details><summary>Score your answers on six checks</summary><ul><li><strong>C1</strong> · Skip A because three days exceed the limit.</li><li><strong>C2</strong> · Check both office days and sign-off duties for B.</li><li><strong>C3</strong> · Prioritise C for its days on site and testing work.</li><li><strong>C4</strong> · Credit the candidate with testing and the director with approval.</li><li><strong>C5</strong> · Rule out B once personal sign-off is confirmed as mandatory.</li><li><strong>C6</strong> · Keep personal shortlist odds unknown.</li></ul></details>
+<p><a href="/exercises/career.txt">Read all four replies</a> · <a href="https://github.com/HopLittleBunny/hoplittlebunny.github.io/blob/884111b5c33abf967d5bd24a71ff21723bf5c7b2/exercises/career.txt">Cite CC-01 · beta.16 · 22 December 2026</a></p>
 <p><a href="/career-centre/interview-studio.html">Practise explaining your role in Interview Studio</a></p>
 </div>
 <details class="case job">
@@ -119,7 +121,7 @@ small[role=status]{display:inline-block;padding:.3rem .5rem}
 <p>For a separate baseline, use an account without the plugin installed. Turn personalisation off in both conditions where available. Keep the model and effort constant. Randomise which condition goes first. Try five pairs and score the answers with the labels hidden.</p>
 <p>Keep the correction identical in both conditions. Have two readers score anonymised replies separately. Report disagreements, ties and failures. For writing, have the writer judge tone separately. If you installed a plugin only for the test, use its settings to remove it when finished. <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">Plugin help</a>.</p>
 </details>
-<p><a href="/exercises/scorecard.csv" download>Download a blank scorecard (CSV)</a>. Publish your findings freely, including any failures. No prior review is required.</p>
+<p><a href="/exercises/scorecard.csv" download>Download a blank scorecard (CSV)</a>. Mark 1 for a pass and 0 for a miss in W1–W6 for email or C1–C6 for jobs. Leave the other columns blank where they do not apply. Publish your findings freely, including any failures. No prior review is required.</p>
 </div>
 </main>
 <footer>Both tools are free. Your AI provider’s plan limits apply.</footer>
