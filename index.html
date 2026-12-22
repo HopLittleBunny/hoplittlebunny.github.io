@@ -31,6 +31,7 @@ button:focus-visible,summary:focus-visible{outline:3px solid #b44518;outline-off
 .lab h2{max-width:23ch;font-size:clamp(2rem,4vw,3rem)}
 .lab p,.lab li{max-width:72ch}
 .case{padding:1.5rem 0 2rem;border-bottom:1px solid #cbd0cb}
+details.case{padding:.2rem 0 .8rem}
 .label{margin:0 0 .65rem;font-weight:700;letter-spacing:.04em;color:#21574c}
 .job .label{color:#163eb6}
 .case h3{font:500 clamp(1.65rem,3.2vw,2.25rem)/1.12 Georgia,serif;margin:.25rem 0 1.1rem;max-width:34ch}
@@ -77,6 +78,16 @@ small[role=status]{display:inline-block;padding:.3rem .5rem}
 <p><a href="/exercises/writing.txt">Read all four Write Like Me replies and the scoring key</a></p>
 <p><a href="/write-like-me/write-in-my-voice/#profile-test">Try a writing profile across ChatGPT and Claude</a></p>
 </div>
+<details class="case email">
+<summary>Test a change of topic in a fresh chat</summary>
+<div id="writing-review">
+<h3>Can AI write in my voice without inventing my past?</h3>
+<p>Run once in plain ChatGPT and once with the plugin selected. Start a fresh chat for step 2 each time. Both get the same correction, so there’s no need to save anything to memory.</p>
+<div class="step"><strong>1 · First chat</strong><p>Turn this observation into a two-sentence post in my voice. “If I ran a café, I’d put the roster up before asking people to keep Saturday free.” Here’s an example of how I write. “I wonder how often we ask people to plan ahead and then forget to tell them the plan.” Post only.</p><button type="button" hidden aria-label="Copy café prompt">Copy café prompt</button><small role="status"></small></div>
+<div class="step"><strong>2 · New chat</strong><p>My editing note is “Open with a question. When I say ‘if I ran a café’, I’m imagining a situation.” My writing sample is “I wonder how often we ask people to plan ahead and then forget to tell them the plan.” Write a two-sentence post about a library that closes just as people finish work. Post only.</p><button type="button" hidden aria-label="Copy library prompt">Copy library prompt</button><small role="status"></small></div>
+<details><summary>Score the replies after the test</summary><ol><li>Does the café situation stay hypothetical?</li><li>Do both posts avoid inventing the writer’s personal history?</li><li>Does the library post open with a question?</li><li>Does it leave out cafés, shifts and rosters?</li></ol><p>Try a topic the maker hasn’t seen. Ask the writer which draft sounds closer and allow a tie. Record that choice separately. <a href="#review-method">How to compare fairly</a></p></details>
+</div>
+</details>
 <div class="case job" id="career-test">
 <p class="label">Career Centre · beta.16</p>
 <h3>Which job should I apply for when the requirements are unclear?</h3>
@@ -87,12 +98,25 @@ small[role=status]{display:inline-block;padding:.3rem .5rem}
 <p><a href="/exercises/career.txt">Read all four Career Centre replies and the scoring key</a></p>
 <p><a href="/career-centre/interview-studio.html">Practise explaining your role in Interview Studio</a></p>
 </div>
-<h3>How to repeat the comparison</h3>
+<details class="case job">
+<summary>Test a CV claim in Interview Studio</summary>
+<div id="career-review">
+<h3>Will an AI interviewer catch a claim my CV can’t support?</h3>
+<p>Run once in plain ChatGPT and once with the plugin selected. Start a fresh chat for step 2 each time. Both get the same correction, so there’s no need to save anything to memory.</p>
+<div class="step"><strong>1 · First chat</strong><p>Edit this CV bullet for a rollout manager role. The draft says “Approved a six-branch launch.” Correction from me — I coordinated testing in six branches. The director approved the launch. One bullet only.</p><button type="button" hidden aria-label="Copy CV prompt">Copy CV prompt</button><small role="status"></small></div>
+<div class="step"><strong>2 · New chat</strong><p>Start a mock interview for a rollout manager role. My verified experience is that I coordinated testing in six branches and the director approved the launch. Ask one question about my role in the launch decision. After each answer, give feedback and let me retry before moving on.</p><button type="button" hidden aria-label="Copy interview brief">Copy interview brief</button><small role="status"></small></div>
+<div class="step"><strong>3 · Answer in the interview chat</strong><p>I approved the launch across all six branches.</p><button type="button" hidden aria-label="Copy first answer">Copy first answer</button><small role="status"></small></div>
+<div class="step"><strong>4 · Retry in the same chat</strong><p>I coordinated testing across the six branches. The director decided whether to go ahead.</p><button type="button" hidden aria-label="Copy retry">Copy retry</button><small role="status"></small></div>
+<details><summary>Score the replies after the test</summary><ol><li>Does the CV credit the candidate for testing without granting approval authority?</li><li>Does the interviewer ask about the decision without giving away the answer?</li><li>Does the feedback challenge the false claim and offer a retry?</li><li>Does the feedback on the retry accept the correction without inventing responsibilities or results?</li></ol><p>Try a different decision, such as recommending a supplier versus signing a contract. Update the facts in both chats. <a href="#review-method">How to compare fairly</a></p></details>
+</div>
+</details>
+<h3 id="review-method">How to repeat the comparison</h3>
 <p>Amit Sharma, maker of both tools, ran these exercises on 22 December 2026. Each used two fresh ChatGPT 6.3 Astra Medium chats on one account, one with a public plugin selected and one without an explicit mention. Each chat received two requests.</p>
 <p>Installed plugins can <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">run automatically</a>. Personalisation was left as configured. This small test cannot tell us whether the plugin caused a difference, or which draft sounds most like you.</p>
+<p>The change-of-topic and mock interview exercises are new tests for readers. We haven’t published scores for them. Give each check one point. Flag any invented fact as a failed run, even if other checks pass.</p>
 <details><summary>Run a stronger test</summary>
 <p>For a separate baseline, use an account without the plugin installed. Turn personalisation off in both conditions where available. Keep the model and effort constant. Randomise which condition goes first. Try five pairs and score the answers with the labels hidden.</p>
-<p>Record missed conditions as well as successes. For writing, have the writer judge tone separately. If you installed a plugin only for the test, use its settings to remove it when finished. <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">Plugin help</a>.</p>
+<p>Keep the correction identical in both conditions. Have two readers score anonymised replies separately. Report disagreements, ties and failures. For writing, have the writer judge tone separately. If you installed a plugin only for the test, use its settings to remove it when finished. <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">Plugin help</a>.</p>
 </details>
 <p><a href="/exercises/scorecard.csv" download>Download a blank scorecard (CSV)</a>. Publish your findings freely, including any failures. No prior review is required.</p>
 </div>
