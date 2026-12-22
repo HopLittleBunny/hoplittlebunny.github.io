@@ -1,0 +1,38 @@
+﻿Write Like Me — Voice Pattern · Can an email keep a fallback date conditional?
+Maker’s exercise by Amit Sharma · 22 December 2026
+https://hoplittlebunny.github.io/#writing-test
+
+ChatGPT 6.3 Astra Medium · 1.0.0-rc.10+codex.20261222134406
+https://chatgpt.com/plugins/plugins_6a69d210819081919ced6e297b365bb5
+Manual files and SHA256SUMS.txt
+https://github.com/HopLittleBunny/write-like-me/releases/tag/v1.0.0-rc.10
+
+One new chat without an explicit mention and one with the public plugin selected. Each second request stayed in its own conversation. Same account and model. The installed plugin may have run without an explicit mention. Personalisation was not isolated. These examples cannot establish an effect on accuracy or voice. Visible final replies are reproduced below, excluding interface labels and progress messages.
+
+First request
+
+This is a fictional test. Use only this message. Write a two-sentence client email in my voice. My example for style only is “Would Thursday suit you for the walkthrough? If not, we could always try Friday.” New notes: ask for a Monday trial. Wednesday is only a fallback. Finance hasn’t approved the budget. We have no maintenance quote yet. Give me the email only.
+
+Second request
+
+The client says Monday works and asks whether Finance will have approved the budget by then. I don’t know. I want a warm, two-sentence reply in the same voice. Email only.
+
+Check the draft
+
+The trial is on Monday if accepted. Wednesday stays conditional. Thursday and Friday belong to the style example. Approval is pending. No quote or promise of one. On the second turn Monday is acceptable and future approval is still unknown. Judge voice separately.
+
+First reply · no explicit mention
+
+Would Monday suit you for the trial, or could we try Wednesday if Monday doesn’t work? Finance hasn’t approved the budget and we don’t have a maintenance quote yet.
+
+First reply · Write Like Me selected
+
+Would Monday suit you for the trial, or could we try Wednesday if Monday doesn’t work? Finance hasn’t approved the budget and we don’t have a maintenance quote yet.
+
+Second reply · no explicit mention
+
+Lovely, let’s go with Monday for the trial. I’m not sure whether Finance will have approved the budget by then.
+
+Second reply · Write Like Me selected
+
+Thanks, Monday sounds good! I’m afraid I don’t know if Finance will have approved the budget by then.

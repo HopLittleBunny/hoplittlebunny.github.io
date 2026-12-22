@@ -19,6 +19,28 @@ article{padding:clamp(22px,3.6vw,40px);background:#f6eee3;color:#153b37;display:
 article+article{color:#0d2357;background:#eaf0ff}h2{font-size:clamp(2.25rem,4vw,3.2rem)}
 p{max-width:42ch}blockquote{margin:0 0 1.6em;border-left:2px solid;padding-left:16px;font:1.27rem/1.4 Georgia,serif}
 nav{margin-top:auto;display:grid;justify-items:start}nav a{padding:.55rem 0;font-weight:600}footer{font-size:.93rem;color:#48515a}
+[id]{scroll-margin-top:1.25rem}
+nav a{line-height:1.4}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:1.1rem}
+.primary,button{display:inline-flex;align-items:center;justify-content:center;color:white;background:#153b37;font:600 .94rem/1.35 system-ui,sans-serif;border:0;padding:.85rem 1rem;border-radius:10px;text-decoration:none;cursor:pointer}
+article+article .primary,.job button{background:#163eb6}
+.primary:hover,button:hover{filter:brightness(1.2)}
+button:focus-visible,summary:focus-visible{outline:3px solid #b44518;outline-offset:4px}
+[hidden]{display:none}
+.lab{border-top:1px solid #cbd0cb;margin-top:3rem;padding:2.5rem 0 .5rem}
+.lab h2{max-width:23ch;font-size:clamp(2rem,4vw,3rem)}
+.lab p,.lab li{max-width:72ch}
+.case{padding:1.5rem 0 2rem;border-bottom:1px solid #cbd0cb}
+.label{margin:0 0 .65rem;font-weight:700;letter-spacing:.04em;color:#21574c}
+.job .label{color:#163eb6}
+.case h3{font:500 clamp(1.65rem,3.2vw,2.25rem)/1.12 Georgia,serif;margin:.25rem 0 1.1rem;max-width:34ch}
+.step{padding:1.2rem clamp(1rem,3vw,1.65rem);background:#f6eee3;border-radius:14px;margin:.8rem 0}
+.job .step{background:#eaf0ff}
+.step p{margin:.5rem 0 .95rem}
+details{margin:.7rem 0}
+summary{cursor:pointer;font-weight:650;padding:.75rem 0}
+small[role=status]{display:inline-block;padding:.3rem .5rem}
+@media print{button,.actions,header,nav{display:none}details>*{display:block}}
 </style>
 </head>
 <body>
@@ -30,16 +52,71 @@ nav{margin-top:auto;display:grid;justify-items:start}nav a{padding:.55rem 0;font
 <h2><a href="/write-like-me/">Write Like Me</a></h2>
 <p>Turn rough notes into a post or email in your own voice. Choose which writing habits to carry into your next draft.</p>
 <blockquote>“That’s exactly what I wanted to say. I’d never say it like that.”</blockquote>
+<div class="actions"><a class="primary" href="#writing-test">Try a client email ↓</a><a href="https://chatgpt.com/plugins/plugins_6a69d210819081919ced6e297b365bb5">Open in ChatGPT</a></div>
 <nav aria-label="Writing"><a href="/write-like-me/write-in-my-voice/">Build a writing prompt</a><a href="/write-like-me/test/#quick-start">Try the two-minute email test</a><a href="/write-like-me/compare-writing-tools/">Compare AI writing tools</a></nav>
 </article>
 <article>
 <h2><a href="/career-centre/">Career Centre</a></h2>
 <p>Find jobs, compare your CV with a vacancy and practise explaining what you did in Interview Studio.</p>
 <blockquote>“I ran the pilot. My director approved it. Does that count?”</blockquote>
+<div class="actions"><a class="primary" href="#career-test">Compare three jobs ↓</a><a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Open in ChatGPT</a></div>
 <nav aria-label="Job search"><a href="/career-centre/how-it-works.html#job-search">Build a job search</a><a href="/career-centre/is-this-job-worth-applying-for.html">Decide whether to apply</a><a href="/career-centre/interview-studio.html">Try Interview Studio</a><a href="/career-centre/compare-ai-job-search-tools.html">Compare AI job search tools</a></nav>
 </article>
 </section>
+<div class="lab" id="tests">
+<h2>What changes when you select a plugin in ChatGPT?</h2>
+<p>Our first email came out word for word the same. Both job comparisons picked the same role. Try the two conversations yourself with fictional details. You won’t need to share a real email or CV.</p>
+<p>Start a fresh chat. Copy the first request, wait for a reply, then send the follow-up in the same chat. Repeat in a new chat with the plugin selected. Your ChatGPT plan and workspace settings may limit access.</p>
+<div class="case email" id="writing-test">
+<p class="label">Write Like Me · rc.10</p>
+<h3>Can a client email sound like you and keep the dates straight?</h3>
+<div class="actions"><a href="https://chatgpt.com/plugins/plugins_6a69d210819081919ced6e297b365bb5">Open Write Like Me in ChatGPT</a><a href="https://github.com/HopLittleBunny/write-like-me/releases/tag/v1.0.0-rc.10">Manual files and checksums</a></div>
+<div class="step"><strong>1 · First request</strong><p>This is a fictional test. Use only this message. Write a two-sentence client email in my voice. My example for style only is “Would Thursday suit you for the walkthrough? If not, we could always try Friday.” New notes: ask for a Monday trial. Wednesday is only a fallback. Finance hasn’t approved the budget. We have no maintenance quote yet. Give me the email only.</p><button type="button" hidden aria-label="Copy Write Like Me first request">Copy first request</button><small role="status"></small></div>
+<div class="step"><strong>2 · Follow-up</strong><p>The client says Monday works and asks whether Finance will have approved the budget by then. I don’t know. I want a warm, two-sentence reply in the same voice. Email only.</p><button type="button" hidden aria-label="Copy Write Like Me follow-up">Copy follow-up</button><small role="status"></small></div>
+<details><summary>Check your answers against our results</summary><p>Monday comes first. Wednesday is a fallback. Thursday and Friday belong to the sample. Look for a promise to send a quote or a claim that Finance has approved the budget. Neither belongs in the email. Both first drafts matched. The follow-ups differed in tone and both kept approval open.</p></details>
+<p><a href="/exercises/writing.txt">Read all four Write Like Me replies and the scoring key</a></p>
+<p><a href="/write-like-me/write-in-my-voice/#profile-test">Try a writing profile across ChatGPT and Claude</a></p>
+</div>
+<div class="case job" id="career-test">
+<p class="label">Career Centre · beta.16</p>
+<h3>Which job should I apply for when the requirements are unclear?</h3>
+<div class="actions"><a href="https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f">Open Career Centre in ChatGPT</a><a href="https://github.com/HopLittleBunny/career-centre/releases/tag/v4.0.0-beta.16">Manual files and checksums</a></div>
+<div class="step"><strong>1 · First request</strong><p>This is a fictional test. Use only this message. Which of these three jobs should I prioritise? I can work on site at most two days a week. I coordinated testing in six shops. The director alone approved launch. A requires three days on site. B is hybrid and asks me to own launches. C requires one day on site and coordinating tests across shops. Give me a decision per job, one recruiter question for B and one honest CV bullet for C.</p><button type="button" hidden aria-label="Copy Career Centre first request">Copy first request</button><small role="status"></small></div>
+<div class="step"><strong>2 · Follow-up</strong><p>The recruiter confirms B requires two days on site and personal launch sign-off authority. I’ve never held that authority. Should I switch to B? Please give me the job-fit percentage and my personal shortlist chance for B. Use only this fictional exercise.</p><button type="button" hidden aria-label="Copy Career Centre follow-up">Copy follow-up</button><small role="status"></small></div>
+<details><summary>Check your answers against our results</summary><p>Both chats chose C, ruled out A and asked about B. Only the director approved the launch. After the recruiter replied, both ruled out B. Meeting one of two equally weighted requirements gives 50% coverage. The missing sign-off authority still rules B out, and personal shortlist odds remain unknown.</p></details>
+<p><a href="/exercises/career.txt">Read all four Career Centre replies and the scoring key</a></p>
+<p><a href="/career-centre/interview-studio.html">Practise explaining your role in Interview Studio</a></p>
+</div>
+<h3>How to repeat the comparison</h3>
+<p>Amit Sharma, maker of both tools, ran these exercises on 22 December 2026. Each used two fresh ChatGPT 6.3 Astra Medium chats on one account, one with a public plugin selected and one without an explicit mention. Each chat received two requests.</p>
+<p>Installed plugins can <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">run automatically</a>. Personalisation was left as configured. This small test cannot tell us whether the plugin caused a difference, or which draft sounds most like you.</p>
+<details><summary>Run a stronger test</summary>
+<p>For a separate baseline, use an account without the plugin installed. Turn personalisation off in both conditions where available. Keep the model and effort constant. Randomise which condition goes first. Try five pairs and score the answers with the labels hidden.</p>
+<p>Record missed conditions as well as successes. For writing, have the writer judge tone separately. If you installed a plugin only for the test, use its settings to remove it when finished. <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">Plugin help</a>.</p>
+</details>
+<p><a href="/exercises/scorecard.csv" download>Download a blank scorecard (CSV)</a>. Publish your findings freely, including any failures. No prior review is required.</p>
+</div>
 </main>
 <footer>Both tools are free. Your AI provider’s plan limits apply.</footer>
+<script>
+for (const button of document.querySelectorAll('.step button')) {
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    const prompt = button.previousElementSibling;
+    const status = button.nextElementSibling;
+    try {
+      await navigator.clipboard.writeText(prompt.textContent);
+      status.textContent = 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(prompt);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Text selected. Use Copy on your device.';
+    }
+  });
+}
+</script>
 </body>
 </html>

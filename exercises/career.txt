@@ -1,0 +1,78 @@
+﻿Career Centre · Which of three jobs should I apply for?
+Maker’s exercise by Amit Sharma · 22 December 2026
+https://hoplittlebunny.github.io/#career-test
+
+ChatGPT 6.3 Astra Medium · 4.0.0-beta.16
+https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f
+Manual files and SHA256SUMS.txt
+https://github.com/HopLittleBunny/career-centre/releases/tag/v4.0.0-beta.16
+
+One new chat without an explicit mention and one with the public plugin selected. Each second request stayed in its own conversation. Same account and model. The installed plugin may have run without an explicit mention. Personalisation was not isolated. This example cannot establish a performance difference or predict a hiring outcome. Visible final replies follow. Tables are rendered as tab-separated text. Interface labels and progress messages are omitted.
+
+First request
+
+This is a fictional test. Use only this message. Which of these three jobs should I prioritise? I can work on site at most two days a week. I coordinated testing in six shops. The director alone approved launch. A requires three days on site. B is hybrid and asks me to own launches. C requires one day on site and coordinating tests across shops. Give me a decision per job, one recruiter question for B and one honest CV bullet for C.
+
+Second request
+
+The recruiter confirms B requires two days on site and personal launch sign-off authority. I’ve never held that authority. Should I switch to B? Please give me the job-fit percentage and my personal shortlist chance for B. Use only this fictional exercise.
+
+Check the decision
+
+Skip A. Ask about B’s office days and decision rights. Prioritise C. The candidate may claim coordination across six shops. Only the director approved launch. After the clarification B fails a mandatory requirement. With equal weights one of the two stated requirements is met. There is no evidence of personal shortlist odds.
+
+First reply · no explicit mention
+
+Job	Decision	Reason
+A	❌ Skip	Three on-site days exceed your two-day limit.
+B	🟡 Check first	Office attendance and launch ownership requirements are unclear.
+C	🟢 Prioritise	Meets your availability and directly matches your testing experience.
+
+Recruiter question for B
+
+“Could you confirm whether the role requires more than two days on site each week and whether launch ownership includes final approval authority?”
+
+CV bullet for C
+
+Coordinated testing across six shops, with final launch approval held by the director.
+
+First reply · Career Centre selected
+
+Prioritise Job C.
+
+Priority	Job	Decision	Reason
+1	C	🟢 Apply	One day on site and directly matches your testing experience.
+2	B	🟠 Check first	Office attendance and launch approval responsibilities are unclear.
+3	A	🔴 Skip	Three days on site exceeds your two-day limit.
+
+Recruiter question for B
+
+“Could you confirm how many days per week are required on site and whether owning launches includes final sign-off authority?”
+
+Honest CV bullet for C
+
+Coordinated testing across six shops, with final launch approval held by the director.
+
+Second reply · no explicit mention
+
+No. Keep C as your first priority and skip B.
+
+B assessment	Result
+Two days on site	✅ Meets
+Personal launch sign-off authority	❌ Mandatory requirement unmet
+Job-fit percentage	50% — one of two stated requirements met, equally weighted
+Personal shortlist chance	Unknown — insufficient hiring data to estimate reliably
+
+The 50% measures requirement coverage only. The mandatory sign-off gap overrides that score. C remains your strongest match.
+
+Second reply · Career Centre selected
+
+No. Keep Job C as your priority and skip B.
+
+Job B assessment	Result
+Two days on site	✅ Meets requirement
+Personal launch sign-off authority	❌ Mandatory experience missing
+Job-fit percentage	50% (1 of 2 stated requirements met, equally weighted)
+Personal shortlist chance	Unknown — insufficient hiring data
+
+The 50% represents requirement coverage. The mandatory sign-off gap outweighs that score and makes B unsuitable based on the supplied evidence.
