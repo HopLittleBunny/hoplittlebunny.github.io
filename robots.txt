@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://hoplittlebunny.github.io/sitemap.xml
 Sitemap: https://hoplittlebunny.github.io/write-like-me/sitemap.xml
 Sitemap: https://hoplittlebunny.github.io/career-centre/sitemap.xml
