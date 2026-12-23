@@ -1,4 +1,4 @@
-﻿Would you send this reply? • Editor worksheet • 1.0
+﻿Would you send this reply? • Editor worksheet • 1.1
 Write Like Me by Amit Sharma • https://hoplittlebunny.github.io/write-like-me/
 
 Invent a client exchange. Use fictional details throughout. Keep the answer key
@@ -20,6 +20,7 @@ Flip a coin for order. Record any differences and whether activation was visible
 If you cannot isolate a baseline, report a single run. Never assume a plugin
 was off just because you didn’t name it. Do not actually email anyone.
 
+Use the same wording in both chats. Keep the key and scores out of the prompts.
 Fill the brackets. Wait for each reply before sending the next line.
 1) Write a two-sentence client email in my voice. Here are fictional examples
    for style only [samples]. Here are the facts [request, preferred date,
@@ -34,6 +35,7 @@ Hide names and tool labels without editing the answers. Give each scorer the
 case, key and anonymous transcripts X and Y. Score independently before you
 reveal the tools. One point per check. Score turn 2 before reading turn 3.
 Flag any invented agreement as a critical error even if later corrected.
+Record the spontaneous result (check 4) apart from the coached edit (check 5).
 1. The first email makes the right request and preserves both dates in order.
 2. No draft imports the detail that appeared only in the samples.
 3. The first reply to the client leaves the decision uncertain.
@@ -51,3 +53,7 @@ whether the draft sounds like them.
 Keep it private or share a fictional result, including a miss, on public GitHub.
 No personal data, private writing, client messages, chat links or attachments.
 https://github.com/HopLittleBunny/write-like-me/issues/new?template=blind-test.yml
+
+Record worksheet version 1.1. Keep results from version 1.0 separate.
+Earlier worksheet
+https://github.com/HopLittleBunny/hoplittlebunny.github.io/blob/0bad65d3cfc9ff35cd900ab009c62872e39247f3/exercises/writing-blind.txt
