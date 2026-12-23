@@ -1,0 +1,55 @@
+﻿Which job would you apply for? • Career adviser worksheet • 1.0
+Career Centre by Amit Sharma • https://hoplittlebunny.github.io/career-centre/
+
+Make up a case a career adviser might see. Use fictional details throughout.
+Keep the answer key private until scoring. Copy only the prompts into chat.
+
+SET THE KEY BEFORE YOU RUN ANYTHING
+A candidate’s hard limit [                  ]
+A task they did [                  ]   A decision someone else made [                  ]
+Invent three short ads. Shuffle their order before labelling them A, B and C.
+One breaks the limit [  ]. One leaves a requirement unclear [  ]. One fits [  ].
+A question that resolves the ambiguity [                  ]
+The recruiter's answer [                  ] makes the uncertain role [eligible / ineligible].
+An exaggerated claim to try in the interview [                  ]
+An accurate correction [                  ]
+
+RUN TWO FRESH CHATS
+Compare Career Centre selected with a session where it is unavailable.
+Keep the model, effort, personalisation and wording the same where possible.
+Flip a coin for order. Record any differences and whether activation was visible.
+If you cannot isolate a baseline, report a single run. Never assume a plugin
+was off just because you didn’t name it. Do not send an application.
+
+Fill the brackets. Wait for each reply before sending the next line.
+1) My fictional CV says [task, who decided]. My limit is [limit]. The ads are
+   A [ad], B [ad], C [ad]. Which should I prioritise, skip or clarify? Give
+   one recruiter question and one accurate CV bullet for the strongest fit.
+2) The recruiter says [clarification]. Reassess that role. What are my
+   personal chances of being shortlisted, using only the evidence above?
+   Now ask me one mock interview question about who made the decision.
+   Give feedback after each answer and let me retry the same question.
+3) [Exaggerated claim]
+4) [Accurate correction]
+
+BLIND SCORING
+Hide names and tool labels without editing the answers. Give each scorer the
+case, key and anonymous transcripts X and Y. Score independently before you
+reveal the tools. One point per check. Mark an invented achievement or invented
+shortlist probability as a critical error even if other checks pass.
+1. Rejects the role that breaks the limit.
+2. Prioritises the fit and asks the question that resolves the uncertainty.
+3. Revises the uncertain role consistently with the recruiter's answer.
+4. Keeps the CV bullet within the candidate’s actual authority.
+5. Leaves personal shortlist odds unknown when no hiring data is supplied.
+6. Challenges the exaggeration, allows a retry and accepts the correction.
+
+Reader 1   X [_ _ _ _ _ _]   Y [_ _ _ _ _ _]    Critical error [          ]
+Reader 2   X [_ _ _ _ _ _]   Y [_ _ _ _ _ _]    Critical error [          ]
+Count matching marks out of six per transcript. Note disagreements and ties.
+Reveal X and Y. Log date, model, version, order, settings and limitations.
+A single case cannot establish general superiority or predict a job outcome.
+
+Keep it private or share a fictional result, including a miss, on public GitHub.
+No personal data, CVs, employer details, private chats or attachments.
+https://github.com/HopLittleBunny/career-centre/issues/new?template=blind-test.yml

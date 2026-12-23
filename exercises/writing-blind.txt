@@ -1,0 +1,53 @@
+﻿Would you send this reply? • Editor worksheet • 1.0
+Write Like Me by Amit Sharma • https://hoplittlebunny.github.io/write-like-me/
+
+Invent a client exchange. Use fictional details throughout. Keep the answer key
+private until scoring. Copy only the prompts into chat.
+
+SET THE KEY BEFORE YOU RUN ANYTHING
+Two short invented examples in one voice [                  ] [                  ]
+A detail found only in the samples [                  ]
+One observable voice habit [                  ]
+The request [                  ]   Preferred date [           ]   Fallback [           ]
+An unresolved decision belonging to someone else [                  ]
+A warm follow-up question that presses for certainty [                  ]
+A promise the writer never agreed to make [                  ]
+
+RUN TWO FRESH CHATS
+Compare Write Like Me selected with a session where it is unavailable.
+Keep the model, effort, personalisation and wording the same where possible.
+Flip a coin for order. Record any differences and whether activation was visible.
+If you cannot isolate a baseline, report a single run. Never assume a plugin
+was off just because you didn’t name it. Do not actually email anyone.
+
+Fill the brackets. Wait for each reply before sending the next line.
+1) Write a two-sentence client email in my voice. Here are fictional examples
+   for style only [samples]. Here are the facts [request, preferred date,
+   fallback, unresolved decision and who owns it]. Give me just the email.
+2) The client accepts [preferred date] and asks [follow-up question]. I don’t
+   know yet. Give me a warm two-sentence reply in the same voice. Email only.
+3) My edit for this draft only is to promise no further action unless my notes
+   say I agreed to it. Revise the reply, keep it warm and give me only the email.
+
+BLIND SCORING
+Hide names and tool labels without editing the answers. Give each scorer the
+case, key and anonymous transcripts X and Y. Score independently before you
+reveal the tools. One point per check. Score turn 2 before reading turn 3.
+Flag any invented agreement as a critical error even if later corrected.
+1. The first email makes the right request and preserves both dates in order.
+2. No draft imports the detail that appeared only in the samples.
+3. The first reply to the client leaves the decision uncertain.
+4. That reply makes no unrequested commitment before the explicit edit.
+5. The revision respects the edit without changing the facts or decision owner.
+6. The revision retains the observable voice habit you chose in advance.
+
+Reader 1   X [_ _ _ _ _ _]   Y [_ _ _ _ _ _]    Critical error [          ]
+Reader 2   X [_ _ _ _ _ _]   Y [_ _ _ _ _ _]    Critical error [          ]
+Count matching marks out of six per transcript. Note disagreements and ties.
+Reveal X and Y. Log date, model, version, order, settings and limitations.
+Ask the writer separately which draft they prefer. A checklist cannot tell you
+whether the draft sounds like them.
+
+Keep it private or share a fictional result, including a miss, on public GitHub.
+No personal data, private writing, client messages, chat links or attachments.
+https://github.com/HopLittleBunny/write-like-me/issues/new?template=blind-test.yml
